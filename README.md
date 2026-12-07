@@ -34,7 +34,7 @@ I co-founded and help run the [Agentic Builders Collective](https://agenticbuild
 
 - **Stanford University**: BSc and MSc in Electrical Engineering, concentration in digital signal processing (supposedly. If someone came up to me to convolve or transform something Fourierly on the spot, I would be very nervous.).
 - **National Institute of Education**: Postgraduate Diploma in Education; in a previous life I taught Computing, Mathematics, and Physics at Raffles Institution.
-- **Certifications**: assorted ones from Apple, Unity, Microsoft, and somehow Minecraft.
+- **Certifications**: Apple Professional Learning Specialist and Apple Certified Trainer, plus assorted others from Apple, Unity, Microsoft, and somehow Minecraft.
 - **Volunteering**: Teacher-mentor and section leader across four runs of [Stanford Code in Place](https://codeinplace.stanford.edu), Stanford's free online intro CS course modelled after [CS106](https://web.stanford.edu/class/cs106a/), where I first started teaching in my sophomore year.
 
 ---
