@@ -13,16 +13,15 @@ I co-founded and help run the [Agentic Builders Collective](https://agenticbuild
 #### Personal projects
 
 - [**JustNow**](https://justnow.tk.sg): a native macOS menu bar app that keeps a short, fully local rewind history of your screen, with OCR, search, screenshots, and zero telemetry ([source](https://github.com/yjsoon/justnow)).
-- [**YNAB Rewards**](https://rewards.soon.sg): a rewards tracker for people who obsessively categorise their YNAB transactions to maximise their credit card rewards. (Hello!) ([source](https://github.com/yjsoon/ynab-rewards-tracker))
+- [**Halation**](https://halation.tk.sg) (preview): credit card rewards tracking without the budgeting, on web and iOS. It's the successor to [YNAB Rewards](https://rewards.soon.sg), for people who want the rewards without obsessively categorising every transaction first.
 
-#### Work and teaching projects
+#### Teaching tools
 
+- [**Classroom Widgets**](https://widgets.tk.sg): a real-time teacher/student activity board with polls, questions, timers, randomisers, and more ([source](https://github.com/tinkertanker/classroom-widgets)).
+- [**Vibbit**](https://vibbit.tk.sg): an AI coding assistant for micro:bit MakeCode, as a Chrome extension or bookmarklet ([source](https://github.com/tinkertanker/vibbit)).
 - [**Bamboobot**](https://bamboobot.tk.sg): generates certificates of achievement with text properly embedded in the PDF ([source](https://github.com/tinkertanker/bamboobot-cert-generator)).
-- [**Classroom Widgets**](https://widgets.tk.sg): a real-time teacher/student activity board with polls, questions, timers, QR codes, randomisers, handouts, feedback, and voice commands ([source](https://github.com/tinkertanker/classroom-widgets)).
-- [**Discord Drive Uploader**](https://github.com/tinkertanker/discord-drive-uploader): a self-hosted Discord bot and setup UI that uploads photos and videos from mapped Discord channels into Google Drive folders.
-- [**Points Accelerator**](https://github.com/tinkertanker/points-accelerator): a Discord economy and assignment bot for class communities, with group points, personal wallets, a marketplace, betting, lucky draws, and an OAuth dashboard.
-- [**TKrobot Stickers**](https://stickers.tk.sg): stickers for the company mascot, made by complaining extensively at imagegen ([source](https://github.com/tinkertanker/tkrobot-stickers)).
-- [**Vibbit**](https://vibbit.tk.sg): an AI coding assistant for micro:bit MakeCode, packaged as a Chrome extension and bookmarklet, with a managed classroom backend as well as bring-your-own-key mode ([source](https://github.com/tinkertanker/vibbit)).
+- [**Tapplet**](https://tapplet.tk.sg): an iPad app for teachers to create tiny interactive applets for any lesson ([source](https://github.com/tinkertanker/tapplet)).
+- Plus Discord bots, mascot stickers, and more at [Tinkercademy Open Source](https://tinkercademy.com/open-source/).
 
 #### Older but still around
 
@@ -31,11 +30,11 @@ I co-founded and help run the [Agentic Builders Collective](https://agenticbuild
 
 ---
 
-### Qualifications and activities I've done
+### Qualifications and activities
 
 - **Stanford University**: BSc and MSc in Electrical Engineering, concentration in digital signal processing (supposedly. If someone came up to me to convolve or transform something Fourierly on the spot, I would be very nervous.).
 - **National Institute of Education**: Postgraduate Diploma in Education; in a previous life I taught Computing, Mathematics, and Physics at Raffles Institution.
-- **Assorted certifications**: Apple Certified Trainer for Swift; Apple & Certiport App Development with Swift Certified User; Apple Professional Learning Specialist; Unity Certified Associate in Game Development; Advanced Certificate in Learning & Performance; Microsoft AI-900; Microsoft and Minecraft(??) Global Training Partner.
+- **Certifications**: assorted ones from Apple, Unity, Microsoft, and somehow Minecraft.
 - **Volunteering**: Teacher-mentor and section leader across four runs of [Stanford Code in Place](https://codeinplace.stanford.edu), Stanford's free online intro CS course modelled after [CS106](https://web.stanford.edu/class/cs106a/), where I first started teaching in my sophomore year.
 
 ---
